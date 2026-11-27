@@ -2,6 +2,16 @@
 
 A full-stack app for running small knockout tennis tournaments. Players and a referee sign up for a tournament. Once it has four players and a referee, the backend shuffles the players into two semifinals and a final, and the referee enters the scores as the matches are played. It has a Spring Boot REST API with a PostgreSQL database and a Next.js frontend.
 
+![Admin view of all matches](docs/screenshots/admin-matches.png)
+
+| Referee: entering scores | Player: joined tournaments |
+|---|---|
+| ![Referee score page](docs/screenshots/referee-score.png) | ![Player tournaments](docs/screenshots/player-tournaments.png) |
+
+| Admin: users | Login |
+|---|---|
+| ![Admin users list](docs/screenshots/admin-users.png) | ![Login page](docs/screenshots/login.png) |
+
 ## Roles
 
 | Role | What they can do |
